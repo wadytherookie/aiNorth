@@ -1,0 +1,3 @@
+name=North
+last_crack_a1=FAILED: Combination not found.
+crack_result_2x3x=SUCCESS: Found '2x3x' after 63 attempts.
